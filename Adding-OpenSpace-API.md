@@ -1,6 +1,9 @@
 A simple official tutorial can be found in the following link:\
 http://wiki.openspaceproject.com/builder/socket-api
 
+The example of this page can be found in:\
+https://github.com/ccnyplanetarium/OpenSpace-remote-control/blob/master/example/OpenSpaceAPI.js
+
 
 ## Getting Start
 In index.js, you can find the following two lines:
