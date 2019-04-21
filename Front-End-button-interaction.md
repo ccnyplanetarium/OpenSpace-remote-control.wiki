@@ -4,6 +4,13 @@ A detailed and simple tutorial of Socket.io can be found in [socket.io chat](htt
 
 
 ## Getting Start
+To test the tutorial 
+```
+cd example
+node FrontEnd
+```
+
+## Explanation
 In https://github.com/ccnyplanetarium/OpenSpace-remote-control/tree/master/example, there are two files related to this tutorial:
 
 **FrontEnd.html** - The html page (front end) that creates button UI and handles button function for users.\
